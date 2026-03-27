@@ -15,6 +15,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Mugah Kitchen & Home Designs | Luxury Interior Solutions",
   description: "Bespoke kitchen and home designs tailored to your lifestyle. Excellence in craftsmanship and modern aesthetics.",
+  icons: {
+    icon: "/logo.png",
+  },
 };
 
 import { WhatsappFAB } from "@/components/ui/whatsapp-fab";
