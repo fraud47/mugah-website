@@ -45,7 +45,7 @@ export function Header() {
           <div className="flex gap-6">
             <div className="flex items-center gap-2">
               <FaPhone size={13} className="text-secondary" />
-              <span>+1 (555) 000-0000</span>
+              <span>0773828126 | 0772528211</span>
             </div>
             <div className="flex items-center gap-2">
               <HiOutlineMailOpen size={13} className="text-secondary" />
@@ -68,8 +68,12 @@ export function Header() {
               : "bg-white border-b border-zinc-100 py-5"
           )}
         >
-          <Link href="/" className={cn("text-2xl font-serif font-bold tracking-tighter transition-colors duration-300", scrolled ? "text-white" : "text-black")}>
-            MUGAH<span className="text-secondary">.</span>
+          <Link href="/" className="flex items-center">
+            <img
+              src="/logo.png"
+              alt="Mugah Designs"
+              className={cn("h-10 md:h-14 w-auto object-contain transition-all duration-300", scrolled ? "brightness-0 invert" : "")}
+            />
           </Link>
 
           <div className={cn("hidden lg:flex gap-8 items-center font-sans text-sm font-semibold tracking-widest uppercase transition-colors duration-300", scrolled ? "text-white" : "text-black")}>
@@ -98,7 +102,9 @@ export function Header() {
         <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" onClick={() => setMobileOpen(false)} />
         <div className={cn("absolute top-0 right-0 h-full w-4/5 max-w-sm bg-primary flex flex-col transition-transform duration-300 ease-in-out", mobileOpen ? "translate-x-0" : "translate-x-full")}>
           <div className="flex justify-between items-center px-8 py-6 border-b border-zinc-800">
-            <span className="text-white text-xl font-serif font-bold tracking-tight">MUGAH<span className="text-secondary">.</span></span>
+            <div className="flex items-center">
+              <img src="/logo.png" alt="Mugah Designs" className="h-8 w-auto object-contain brightness-0 invert" />
+            </div>
             <button onClick={() => setMobileOpen(false)} aria-label="Close menu" className="text-zinc-400 hover:text-white transition-colors">
               <HiX size={24} />
             </button>

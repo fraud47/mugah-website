@@ -10,9 +10,9 @@ export function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12">
         {/* Brand */}
         <div className="flex flex-col gap-5 sm:col-span-2 lg:col-span-1">
-          <h2 className="text-3xl font-serif font-bold tracking-tighter">
-            MUGAH<span className="text-secondary">.</span>
-          </h2>
+          <div className="flex items-center">
+            <img src="/logo.png" alt="Mugah Designs" className="h-12 w-auto object-contain brightness-0 invert" />
+          </div>
           <p className="text-zinc-400 text-sm leading-relaxed">
             Elevating everyday living through bespoke kitchen and home designs. Craftsmanship meets modern elegance in every project.
           </p>
@@ -53,7 +53,7 @@ export function Footer() {
           <div className="flex flex-col gap-4 text-sm text-zinc-400">
             <div className="flex items-start gap-3">
               <FaPhone size={14} className="text-secondary mt-0.5 flex-shrink-0" />
-              <span>+1 (555) 000-0000</span>
+              <span>0773828126 <br/> 0772528211</span>
             </div>
             <div className="flex items-start gap-3">
               <HiOutlineMailOpen size={16} className="text-secondary mt-0.5 flex-shrink-0" />
@@ -61,7 +61,7 @@ export function Footer() {
             </div>
             <div className="flex items-start gap-3">
               <FaMapMarkerAlt size={14} className="text-secondary mt-0.5 flex-shrink-0" />
-              <span>123 Design Avenue, Studio City, CA 90012</span>
+              <span>4145 Mainway Meadows Waterfalls, Harare</span>
             </div>
           </div>
         </div>

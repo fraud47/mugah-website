@@ -42,6 +42,48 @@ export const projects: Project[] = [
     image: "/home.jpeg",
     description: "A full home interior transformation blending clean lines with warm natural materials for timeless elegance.",
   },
+  {
+    title: "Complete Kitchen Overhaul",
+    category: "Kitchen Design",
+    image: "/complete_kitchen.jpeg",
+    description: "A comprehensive kitchen redesign featuring modern appliances and expansive counter space.",
+  },
+  {
+    title: "Custom Fitted Wardrobe",
+    category: "Bedroom Storage",
+    image: "/another_fitted_wadrobe.jpeg",
+    description: "Tailor-made fitted wardrobes maximizing storage efficiency without compromising on style.",
+  },
+  {
+    title: "Bespoke Cupboards",
+    category: "Storage Solutions",
+    image: "/cupboards.jpeg",
+    description: "Custom-built cupboards offering seamless integration and elegant storage.",
+  },
+  {
+    title: "Modern Sink Installation",
+    category: "Bathroom & Fixtures",
+    image: "/morden_sink.jpeg",
+    description: "A contemporary sink paired with premium metallic fixtures for a sleek finish.",
+  },
+  {
+    title: "Elegant White Kitchen",
+    category: "Kitchen Design",
+    image: "/white_kitchen.jpeg",
+    description: "A timeless all-white kitchen design with marble countertops and sophisticated lighting.",
+  },
+  {
+    title: "Modern Wardrobe",
+    category: "Bedroom Storage",
+    image: "/new_wadrobe_pic.jpeg",
+    description: "A highly functional modern wardrobe system featuring sleek doors and organized interiors.",
+  },
+  {
+    title: "Aluminium Window Installation",
+    category: "Windows & Doors",
+    image: "/window_aluminium.jpeg",
+    description: "Durable and stylish aluminium windows maximizing natural light and energy efficiency.",
+  },
 ];
 
 export const categories = ["All", ...Array.from(new Set(projects.map((p) => p.category)))];
